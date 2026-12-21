@@ -12,7 +12,7 @@
 					<defName>MLRP_Achievement_ThingPone</defName>
 					<label>Avoid Eye Contact</label>
 					<description>Build Thingpone</description>
-					<tab>MLRP_DLCAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_Thingpone</def>
@@ -27,7 +27,7 @@
 					<defName>MLRP_Achievement_ThingPoneBioferrite</defName>
 					<label>As The Void Intended</label>
 					<description>Build a bioferrite Thingpone</description>
-					<tab>MLRP_DLCAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_Thingpone</def>

@@ -337,7 +337,7 @@ namespace MLRP_ResearchTracker
             {
                 NMMRecipeUnlocked = DefDatabase<RecipeDef>.GetNamed("MLRP_NMM_GlitterworldMedicine").label;
 				THRecipeUnlocked = DefDatabase<RecipeDef>.GetNamed("MLRP_TH_BulkManufactureMedicine").label;
-				string MultLetterText = "MLRP_DBLetterText".Translate(NMMRecipeUnlocked) + "\n\n" + "MLRP_SELetterText".Translate(THRecipeUnlocked);
+				string MultLetterText = "MLRP_DBLetterText".Translate(NMMRecipeUnlocked) + "\n\n" + "MLRP_THLetterText".Translate(THRecipeUnlocked);
                 
                 if (LettersEnabled == true)
                 {

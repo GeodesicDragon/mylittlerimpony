@@ -50,6 +50,7 @@
 	<MLRP_THLetterText>Now available at Tree Hugger:\n\n{0}</MLRP_THLetterText>
 	<MLRP_TPLetterText>Now available at Thingpone:\n\n{0}</MLRP_TPLetterText>
 	<MLRP_NVLetterText>Now available at Nebula Veil:\n\n{0}</MLRP_NVLetterText>
+	<MLRP_DLLetterText>Now available at the drug lab:\n\n{0}</MLRP_DLLetterText>
 	
 	<!--MOD SETTINGS-->
 	
@@ -91,9 +92,12 @@
 	<MLRP_NRSpawnTime>Nurse Redheart will spawn medicine every {0} days</MLRP_NRSpawnTime>
 	<MLRP_CiderSpawnAmount>Super Speedy Cider Squeezy 6000 will spawn {0} beer</MLRP_CiderSpawnAmount>
 	<MLRP_CiderSpawnTime>Super Speedy Cider Squeezy 6000 will spawn beer every {0} days</MLRP_CiderSpawnTime>
-	<MLRP_DerpyMass>Derpy Hooves can carry a total mass of {0} and will require {0} stuff to build</MLRP_DerpyMass>
+	<MLRP_DerpyMass>Derpy Hooves will carry a maximum of {0} mass and require {0} stuff to build</MLRP_DerpyMass>
 	<MLRP_PlushieRecyling>Recycling destroyed plushies will recover {0} materials</MLRP_PlushieRecyling>
+	<MLRP_FabricExchangeStuff>Building the Fabric Exchange requires {0} stuff</MLRP_FabricExchangeStuff>
+	<MLRP_StoneExchangeStuff>Building the Stone Exchange requires {0} stuff</MLRP_StoneExchangeStuff>
 	<MLRP_TreeHuggerStuff>Building Tree Hugger requires {0} stuff</MLRP_TreeHuggerStuff>
+	<MLRP_GladmaneStuff>Building Gladmane requires {0} stuff</MLRP_GladmaneStuff>
 	<MLRP_OldTSTex>Use old Twilight Sparkle texture</MLRP_OldTSTex>
 	<MLRP_RestartRequiredHeader>Restart Required</MLRP_RestartRequiredHeader>
 	<MLRP_ChangeNeedsRestart>Changing these settings will require you to restart the game.</MLRP_ChangeNeedsRestart>
@@ -140,6 +144,8 @@
 	<MLRP_ExtraScrewballOutputText>+25% to Screwball power output.</MLRP_ExtraScrewballOutputText>
 	<MLRP_MedievalOverhaul>[My Little RimPony] Medieval Overhaul patches have been applied.</MLRP_MedievalOverhaul>
 	
+	<MLRP_MedPodCutiePox>[MedPod] Allow MedPods to cure the Cutie Pox</MLRP_MedPodCutiePox>
+	
 	<!--COMMS CONSOLE INTERACTIONS-->
 	
 	<MLRP_NPCFactionGreetingHostile>{0} hurls some insults at you and cuts the feed.</MLRP_NPCFactionGreetingHostile>
@@ -152,6 +158,22 @@
     <MLRP_BatponyGreetingHostile>{0} hurls expletives into the microphone and cuts the feed.</MLRP_BatponyGreetingHostile>
     <MLRP_BatponyGreetingHostileAppreciative>{0} tells you that {0_pronoun} will not engage in any form of meaningful communication until you improve your relationship with {0_possessive} tribe, then terminates the call.</MLRP_BatponyGreetingHostileAppreciative>
     <MLRP_BatponyGreetingWary>{0} greets you.</MLRP_BatponyGreetingWary>
-    <MLRP_BatponyGreetingWarm>{0} greets you happily and asks how {0_pronoun} can be of service.</MLRP_BatponyGreetingWarm>	
+    <MLRP_BatponyGreetingWarm>{0} greets you happily and asks how {0_pronoun} can be of service.</MLRP_BatponyGreetingWarm>
+	
+	<!--GLADMANE-->
+	
+	<MLRP_GladmaneCompQuality>Each offer must specify a weapon or apparel with CompQuality.</MLRP_GladmaneCompQuality>
+	<MLRP_GladmanePositiveCost>Silver cost for {0} cannot be negative.</MLRP_GladmanePositiveCost>
+	<MLRP_GladmaneInvalidMaterial>{0} needs a valid material.</MLRP_GladmaneInvalidMaterial>
+	<MLRP_GladmaneNotStuffable>{0} does not accept a material.</MLRP_GladmaneNotStuffable>
+	<MLRP_GladmaneChancesAddFailure>Quality chances must be non-negative and add up to no more than 100%.</MLRP_GladmaneChancesAddFailure>
+	<MLRP_GladmaneChancesNoOffers>Gladmane needs at least one offer.</MLRP_GladmaneChancesNoOffers>
+	<MLRP_GladmaneDefaultLabel>Purchase Equipment</MLRP_GladmaneDefaultLabel>
+	<MLRP_GladmaneDefaultDesc>Quality Chances:\n\nExcellent: 90%\nMasterwork: 9%\nLegendary: 1%</MLRP_GladmaneDefaultDesc>
+	<MLRP_GladmaneInvalidChances>Error: Quality chances are invalid.</MLRP_GladmaneInvalidChances>
+	<MLRP_GladmaneInsufficientSilver>Purchase failed: There is no longer enough silver in storage.</MLRP_GladmaneInsufficientSilver>
+	<MLRP_GladmaneInsufficientSpace>Item placement failed. Clear a space around Gladmane and try again.</MLRP_GladmaneInsufficientSpace>
+	<MLRP_GladmaneNoQualityRating>Error: This item cannot receive a quality rating.</MLRP_GladmaneNoQualityRating>
+	<MLRP_GladmaneDeliveryFailure>Error: Gladmane could not deliver the item.</MLRP_GladmaneDeliveryFailure>
 	
 </LanguageData>

@@ -10,8 +10,8 @@
 				<AchievementsExpanded.AchievementDef>
 					<defName>MLRP_VFED_Achievement_Spitfire</defName>
 					<label>Well, Whoop Dee Doodle Doo!</label>
-					<description>Build a Spitfire</description>
-					<tab>MLRP_BuildingAchievementTab</tab>
+					<description>Build Spitfire</description>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_VFE_Deserters_Spitfire</def>

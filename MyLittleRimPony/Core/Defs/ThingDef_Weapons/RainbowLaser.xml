@@ -2,7 +2,7 @@
 
 <!--BASES-->
 
-<ThingDef Name="BaseProjectileHarmony" Abstract="True">
+	<!--<ThingDef Name="BaseProjectileHarmony" Abstract="True">
     <category>Projectile</category>
     <tickerType>Normal</tickerType>
     <altitudeLayer>Projectile</altitudeLayer>
@@ -18,19 +18,29 @@
 		<speed>30</speed>
       <armorPenetrationBase>0.8</armorPenetrationBase>
 	</projectile>
-  </ThingDef>
+  </ThingDef>-->
   
 <!--PROJECTILE-->
 
-<ThingDef ParentName="BaseProjectileHarmony">
+<ThingDef>
 	<defName>Projectile_HarmonyRainbow</defName>
 	<label>harmony laser</label>
 	<graphicData>
 		<texPath>Things/Projectiles/RainbowLaser</texPath>
 		<graphicClass>Graphic_Single</graphicClass>
 		<drawSize>1</drawSize>
+		<shaderType>Transparent</shaderType>
 	</graphicData>
+    <category>Projectile</category>
+    <tickerType>Normal</tickerType>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <thingClass>Bullet</thingClass>
+    <useHitPoints>False</useHitPoints>
+    <neverMultiSelect>True</neverMultiSelect>
 	<projectile>
+		<damageDef>Bullet</damageDef>
+		<speed>25</speed>
+		<armorPenetrationBase>0.8</armorPenetrationBase>
 		<damageAmountBase>25</damageAmountBase>
 		<stoppingPower>1.5</stoppingPower>
 	</projectile>

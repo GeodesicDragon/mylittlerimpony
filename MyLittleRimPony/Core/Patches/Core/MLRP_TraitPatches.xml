@@ -11,7 +11,7 @@
 	    </value>
 	</Operation>-->
 	
-	<!--IGNORE INSULTS-->
+	<!--BRONIES IGNORE INSULTS-->
 	
 	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThoughtDef[defName="InsultedMood"]/nullifyingTraits</xpath>
@@ -49,7 +49,7 @@
 		</match>
 	</Operation>
 	
-	<!--DO NOT JUDGE OTHERS-->
+	<!--BRONIES DO NOT JUDGE OTHERS-->
 	
 	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThoughtDef[defName="Disfigured"]/nullifyingTraits</xpath>

@@ -12,7 +12,7 @@
 					<defName>MLRP_Achievement_NebulaVeil</defName>
 					<label>Rocket Science</label>
 					<description>Help Nebula Veil open for business</description>
-					<tab>MLRP_DLCAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_NebulaVeil</def>
@@ -27,7 +27,7 @@
 					<defName>MLRP_Achievement_ZippStorm</defName>
 					<label>A Whole Lot More Interesting</label>
 					<description>Craft a Zipp Storm plushie</description>
-					<tab>MLRP_DLCAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.ItemCraftTracker">
 						<def>PonyPlush_ZippStorm</def>

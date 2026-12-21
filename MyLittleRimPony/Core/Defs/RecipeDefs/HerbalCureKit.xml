@@ -6,20 +6,16 @@
 		<description>Prepare a remedy for many an affliction using herbal medicine.</description>
 		<jobString>making herbal cure kit</jobString>
 		<researchPrerequisite>MLRP_CurePoisonJokeAddictionResearch</researchPrerequisite>
-		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
-		<workSkill>Crafting</workSkill>
+		<workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+		<workSkill>Intellectual</workSkill>
 		<effectWorking>Cook</effectWorking>
 		<soundWorking>Recipe_Drug</soundWorking>
 		<allowMixingIngredients>false</allowMixingIngredients>
 		<workAmount>300</workAmount>
 		<recipeUsers>
-			<li>DrugLab</li>
 			<li>PlushieBench</li>
+			<li>DrugLab</li>
 		</recipeUsers>
-		<skillRequirements>
-			<Crafting>6</Crafting>
-			<Intellectual>6</Intellectual>
-		</skillRequirements>
 		<ingredients>
 			<li>
 				<filter>

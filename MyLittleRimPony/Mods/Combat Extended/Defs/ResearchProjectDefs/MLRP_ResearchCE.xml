@@ -21,7 +21,6 @@
 		<description>Unlocks the ability to craft both varieties of harmony laser ammo.</description>
 		<prerequisites>
 			<li>MLRP_CE_AmmoResearch</li>
-			<li>MLRP_WeaponisedElementsResearch</li>
 		</prerequisites>
 		<tab>MLRP_ResearchTab</tab>
 		<researchViewX>1</researchViewX>

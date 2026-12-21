@@ -3,7 +3,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_Alicorn</defName>
     <label>alicorn</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nAlicorns have exceptional artistic and social skills, but fare poorly at everything else. They are exceedingly beautiful, and can heal wounds or gain immunity to disease faster than other races, but are vulnerable to attack.\n\nThey can also increase their social skills by a substantial amount for a time, but only once per quadrum.</description>
+    <description>Alicorns have exceptional artistic and social skills, but fare poorly at everything else. They are exceedingly beautiful, and can heal wounds or gain immunity to disease faster than other races, but are vulnerable to attack.\n\nThey can also increase their social skills by a substantial amount for a time, but only once per quadrum.</description>
     <descriptionShort>Alicorns are beautiful, have excellent art and social skills, and can heal very fast. They are vulnerable to attack, and struggle with many other skills, but have the ability to vastly increase their social skills once per quadrum.</descriptionShort>
 	<iconPath>UI/Icons/Genes/Alicorn</iconPath>
 	<nameMaker>NamerBrony</nameMaker>
@@ -47,7 +47,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_EarthPony</defName>
     <label>earth pony</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nEarth ponies are sturdy beings who excel at working with nature, but aren't very good at more 'advanced' skills, such as crafting.\n\nThey also have quite large appetites, and will consume more food than the other pony races.</description>
+    <description>Earth ponies are sturdy beings who excel at working with nature, but aren't very good at more 'advanced' skills, such as crafting.\n\nThey also have quite large appetites, and will consume more food than the other pony races.</description>
     <descriptionShort>Earth ponies excel at working with plants and animals, but struggle with more intellectual skills. They can shrug off most blows, and will not slow down when attacked. However, they do tend to eat a lot.</descriptionShort>
 	<iconPath>UI/Icons/Genes/EarthPony</iconPath>
 	<nameMaker>NamerBrony</nameMaker>
@@ -84,7 +84,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_Unicorn</defName>
     <label>unicorn</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nUnicorns are very smart, exceptionally calm, and stop bleeding quickly. They are fast learners, but terrible at manual labour tasks such as mining.</description>
+    <description>Unicorns are very smart, exceptionally calm, and stop bleeding quickly. They are fast learners, but terrible at manual labour tasks such as mining.</description>
     <descriptionShort>Unicorns are calm, fast learners who excel at research and medicine, but struggle with more manual skills.</descriptionShort>
 	<iconPath>UI/Icons/Genes/Unicorn</iconPath>
 	<nameMaker>NamerBrony</nameMaker>
@@ -121,7 +121,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_Pegasus</defName>
     <label>pegasus</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nPegasi excel at combat, but have poor skills in pretty much everything else. They can see in the dark, move very fast, and don't consume any more or less food than baseliners.\n\nHowever, a side effect of the xenogerm implantation process has heightened their aggression levels, which seriously hampers their social abilities.</description>
+    <description>Pegasi excel at combat, but have poor skills in pretty much everything else. They can see in the dark, move very fast, and don't consume any more or less food than baseliners.\n\nHowever, a side effect of the xenogerm implantation process has heightened their aggression levels, which seriously hampers their social abilities.</description>
     <descriptionShort>Pegasi excel at combat, but struggle with everything else. They are aggressive, fast movers who perform well in melee and can see in the dark.</descriptionShort>
 	<iconPath>UI/Icons/Genes/Pegasus</iconPath>
 	<nameMaker>NamerBrony</nameMaker>
@@ -164,7 +164,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_Changeling</defName>
     <label>changeling</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nChangelings are a race of insect-like equines who can change their form to that of any creature they like; they then use this ability to gather love, which they bring back to their hives and feed on.\n\nThese humanoid changelings lack the ability to shapeshift, but they make up for that with their skills in crafting and construction, though they are terrible at pretty much anything else. They are not very nice to look at, but they have high libidos, are very fertile, can eat pretty much anything, don't get cold easily, and thrive in polluted areas.\n\nSide effects of the xenogerm implementation process include the ability to shoot acid at their enemies, as well as a fear of fire.</description>
+    <description>Changelings are a race of insect-like equines who can change their form to that of any creature they like; they then use this ability to gather love, which they bring back to their hives and feed on.\n\nThese humanoid changelings lack the ability to shapeshift, but they make up for that with their skills in crafting and construction, though they are terrible at pretty much anything else. They are not very nice to look at, but they have high libidos, are very fertile, can eat pretty much anything, don't get cold easily, and thrive in polluted areas.\n\nSide effects of the xenogerm implementation process include the ability to shoot acid at their enemies, as well as a fear of fire.</description>
     <descriptionShort>Changelings excel at crafting and construction, but are bad at everything else. They can spray acid at their enemies, survive in cold areas with ease and have high libidos and fertility alongside robust digestive systems and the ability to thrive in polluted areas. They are afraid of fire and very ugly to look at.</descriptionShort>
 	<iconPath>UI/Icons/Genes/Changeling</iconPath>
 	<nameMaker>NamerBrony</nameMaker>
@@ -218,7 +218,7 @@
 <XenotypeDef>
     <defName>MLRP_Xeno_DiamondDog</defName>
     <label>diamond dog</label>
-    <description>This xenotype is one of several that was created by a group calling itself the 'Equestrian Integration Society.' Their goal was to create xenotypes based on the many races that inhabit Equestria, but the end results turned out to be much different than they expected.\n\nDiamond Dogs are exceptional miners who thrive in the underground parts of the world, where they have developed strong stomachs, super strong immunity, a complete disregard for psychic phenomena, and a lowered need to sleep. A lifetime spent underground has built up their resistances to varying levels of cold and heat, though a side effect of the xenogerm implantation process has resulted in a heightened level of aggression.</description>
+    <description>Diamond Dogs are exceptional miners who thrive in the underground parts of the world, where they have developed strong stomachs, super strong immunity, a complete disregard for psychic phenomena, and a lowered need to sleep. A lifetime spent underground has built up their resistances to varying levels of cold and heat, though a side effect of the xenogerm implantation process has resulted in a heightened level of aggression.</description>
     <descriptionShort>Diamond Dogs are exceptional miners with strong stomachs and immune systems, total immunity to psychic phenomena, and a less frequent need for rest. They are also resistant to cold and heat, but highly aggressive.</descriptionShort>
 	<iconPath>UI/Icons/Genes/DiamondDog</iconPath>
 	<nameMaker>NamerDog</nameMaker>

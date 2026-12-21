@@ -11,7 +11,7 @@
 					<defName>MLRP_Achievement_Littlepip</defName>
 					<label>Fresh Out The Stable</label>
 					<description>Build Littlepip</description>
-					<tab>MLRP_BuildingAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_Rimatomics_Littlepip</def>

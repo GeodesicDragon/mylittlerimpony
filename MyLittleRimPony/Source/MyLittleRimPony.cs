@@ -902,4 +902,61 @@ namespace MyLittleRimPony
         }
     }
 
+    // NMM KIBBLE: USE ACTUAL INGREDIENTS INSTEAD OF SILVER
+
+    [HarmonyPatch(typeof(GenRecipe), nameof(GenRecipe.MakeRecipeProducts))]
+    public static class NightmareMoonKibbleIngredients
+    {
+        private static readonly string[] Meats =
+        {
+            "Meat_Chicken",
+            "Meat_Cow",
+            "Meat_Deer",
+            "Meat_Muffalo"
+        };
+
+        private static readonly string[] Vegetables =
+        {
+            "RawCorn",
+            "RawPotatoes",
+            "RawRice"
+        };
+
+        public static void Postfix(
+            RecipeDef __0,
+            ref IEnumerable<Thing> __result)
+        {
+            if (__0.defName == "MLRP_NMM_Kibble")
+                __result = ReplaceIngredients(__result);
+        }
+
+        private static IEnumerable<Thing> ReplaceIngredients(
+            IEnumerable<Thing> products)
+        {
+            ThingDef meat =
+                DefDatabase<ThingDef>.GetNamed(Meats.RandomElement());
+
+            ThingDef vegetable =
+                DefDatabase<ThingDef>.GetNamed(Vegetables.RandomElement());
+
+            foreach (Thing product in products)
+            {
+                if (product.def == ThingDefOf.Kibble)
+                {
+                    CompIngredients ingredients =
+                        product.TryGetComp<CompIngredients>();
+
+                    if (ingredients != null)
+                    {
+                        ingredients.ingredients.Clear();
+                        ingredients.RegisterIngredient(meat);
+                        ingredients.RegisterIngredient(vegetable);
+                    }
+                }
+
+                yield return product;
+            }
+        }
+    }
+
 }

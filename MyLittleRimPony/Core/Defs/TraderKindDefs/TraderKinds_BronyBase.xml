@@ -523,6 +523,7 @@
         <customCountRanges>
           <Luciferium>7~25</Luciferium>
           <Hyperweave>40~120</Hyperweave>
+          <MLRP_HeartsDesire>0~1</MLRP_HeartsDesire>
         </customCountRanges>
       </li>
 	  
@@ -557,12 +558,12 @@
 	  <!--MLRP Exotic Buildings-->
       <li Class="StockGenerator_SingleDef">
         <thingDef>MLRP_SSCS6K</thingDef>
-        <countRange>-19~1</countRange> <!--5% chance... I think.-->
+        <countRange>-18~1</countRange> <!--5% chance... I think.-->
       </li>
 
       <li Class="StockGenerator_SingleDef">
         <thingDef>MLRP_NurseRedheart</thingDef>
-        <countRange>-19~1</countRange> <!--5% chance... I think.-->
+        <countRange>-18~1</countRange> <!--5% chance... I think.-->
       </li>
       
     </stockGenerators>

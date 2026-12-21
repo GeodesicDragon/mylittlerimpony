@@ -101,7 +101,7 @@
 	<RecipeDef ParentName="MLRP_NebulaVeilBase">
 		<defName>MLRP_NV_VacskinGland</defName>
 		<label>purchase vacskin gland</label>
-		<description>Offer silver in exchange for a neurocalculator.\n\nNebula asks that you provide the materials normally used to make one, as well as tell her a story about your orbital adventures (she doesn't care if you make one up).</description>
+		<description>Offer silver in exchange for a vacskin gland.\n\nNebula asks that you provide the materials normally used to make one, as well as tell her a story about your orbital adventures (she doesn't care if you make one up).</description>
 		<researchPrerequisite>SkinHardening</researchPrerequisite>
 		<ingredients>
 			<li>

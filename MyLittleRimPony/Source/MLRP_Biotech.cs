@@ -1,10 +1,34 @@
 ﻿using MLRP_ModSettings;
+using HarmonyLib;
 using RimWorld;
 using System.Xml;
 using Verse;
 
 namespace MLRP_Biotech
 {
+    [HarmonyPatch(typeof(PawnGenerator), nameof(PawnGenerator.GeneratePawn), typeof(PawnGenerationRequest))]
+    [HarmonyAfter("rimworld.erdelf.alien_race.main")]
+    internal static class PawnGenerator_DiamondDogNewborn
+    {
+        private static void Prefix(ref PawnGenerationRequest request)
+        {
+            if (request.AllowedDevelopmentalStages != DevelopmentalStage.Newborn)
+            {
+                return;
+            }
+
+            // Births can reuse the mother's pawn kind, including its adult skill requirements.
+            switch (request.KindDef?.defName)
+            {
+                case "DiamondDog_Alpha":
+                case "DiamondDogSoldier":
+                case "DiamondDogArcher":
+                    request.PawnKindDefGetter = null;
+                    request.KindDef = DefDatabase<PawnKindDef>.GetNamed("MLRP_DiamondDogNewborn");
+                    break;
+            }
+        }
+    }
 
     // BRONIES LOVE MLP XENOTYPES
 

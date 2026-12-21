@@ -51,6 +51,9 @@
 			<li>Fabric</li>
 			<li>Leathery</li>
 		</stuffCategories>
+		<costList>
+		  <Silver>25</Silver>
+		</costList>
 		<tradeTags>
 			<li>MLRP_Plushie</li>
 		</tradeTags>

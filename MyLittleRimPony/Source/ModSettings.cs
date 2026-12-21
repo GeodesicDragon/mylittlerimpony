@@ -1,5 +1,6 @@
 ﻿using MyLittleRimPony;
 using RimWorld;
+using System.Diagnostics.Eventing.Reader;
 using System.Linq;
 using System.Net.Configuration;
 using System.Reflection;
@@ -46,11 +47,14 @@ namespace MLRP_ModSettings
         public bool DogFactionNewGame = true;
         public bool BatFactionNewGame = true;
         public int plushieRecycling = 75;
+        public int FabricExchangeStuff = 200;
+        public int StoneExchangeStuff = 200;
         public int TreeHuggerStuff = 200;
         public int ThingponeStuff = 250;
         public bool xenoChem = false;
         public bool useOldTSTex = false;
         public bool TreeOfHarmony = true;
+        public bool CureCutiePox = false;
 
         public void ResetToDefaults()
         {
@@ -86,13 +90,16 @@ namespace MLRP_ModSettings
             DogFactionNewGame = true;
             BatFactionNewGame = true;
             plushieRecycling = 75;
-            TreeHuggerStuff = 200;
+			FabricExchangeStuff = 200;
+			StoneExchangeStuff = 200;
+			TreeHuggerStuff = 200;
             ThingponeStuff = 250;
             xenoChem = false;
             useOldTSTex = false;
             TreeOfHarmony = true;
-			
-			Messages.Message("MLRP_RestartRequired".Translate(), MessageTypeDefOf.TaskCompletion, historical: false);
+            CureCutiePox = false;
+
+            Messages.Message("MLRP_RestartRequired".Translate(), MessageTypeDefOf.TaskCompletion, historical: false);
         }
 
         public override void ExposeData()
@@ -129,11 +136,15 @@ namespace MLRP_ModSettings
             Scribe_Values.Look(ref DogFactionNewGame, "DogFactionNewGame", false);
             Scribe_Values.Look(ref BatFactionNewGame, "BatFactionNewGame", false);
             Scribe_Values.Look(ref plushieRecycling, "plushieRecycling", 75);
+            Scribe_Values.Look(ref FabricExchangeStuff, "FabricExchangeStuff", 200);
+            Scribe_Values.Look(ref StoneExchangeStuff, "StoneExchangeStuff", 200);
             Scribe_Values.Look(ref TreeHuggerStuff, "TreeHuggerStuff", 200);
             Scribe_Values.Look(ref ThingponeStuff, "ThingponeStuff", 250);
             Scribe_Values.Look(ref xenoChem, "xenoChem", false);
             Scribe_Values.Look(ref useOldTSTex, "useOldTSTex", false);
             Scribe_Values.Look(ref TreeOfHarmony, "TreeOfHarmony", true);
+            Scribe_Values.Look(ref CureCutiePox, "CureCutiePox", false);
+
             base.ExposeData();
         }
     }
@@ -177,6 +188,11 @@ namespace MLRP_ModSettings
             MLRP_Options.Label("MLRP_SunnyMinRaidThreat".Translate(settings.SunnyMinRaidThreat));
             settings.SunnyMinRaidThreat = (int)MLRP_Options.Slider(settings.SunnyMinRaidThreat, 1000, 10000);
 
+            if (ModsConfig.IsActive("sumghai.medpod"))
+            {
+                MLRP_Options.CheckboxLabeled("MLRP_MedPodCutiePox".Translate(), ref settings.CureCutiePox);
+            }
+
             MLRP_Options.GapLine();
 
             Text.Font = GameFont.Medium;
@@ -194,6 +210,12 @@ namespace MLRP_ModSettings
 
             MLRP_Options.Label("MLRP_DerpyMass".Translate(settings.DerpyMass));
             settings.DerpyMass = (int)MLRP_Options.Slider(settings.DerpyMass, 300, 1500);
+
+            MLRP_Options.Label("MLRP_FabricExchangeStuff".Translate(settings.FabricExchangeStuff));
+            settings.FabricExchangeStuff = (int)MLRP_Options.Slider(settings.FabricExchangeStuff, 100, 500);
+
+            MLRP_Options.Label("MLRP_StoneExchangeStuff".Translate(settings.StoneExchangeStuff));
+            settings.StoneExchangeStuff = (int)MLRP_Options.Slider(settings.StoneExchangeStuff, 100, 500);
 
             MLRP_Options.Label("MLRP_TreeHuggerStuff".Translate(settings.TreeHuggerStuff));
             settings.TreeHuggerStuff = (int)MLRP_Options.Slider(settings.TreeHuggerStuff, 100, 500);
@@ -413,6 +435,8 @@ namespace MLRP_ModSettings
             int ScrewballCost = settings.ScrewballStuff;
             int SisterCost = settings.SisterStuff;
             int ThingponeCost = settings.ThingponeStuff;
+            int FabricExchangeCost = settings.FabricExchangeStuff;
+            int StoneExchangeCost = settings.StoneExchangeStuff;
             int TreeHuggerCost = settings.TreeHuggerStuff;
             int DBChemfuelCost = settings.DBChemfuelCost;
             int DBChemfuelHalfCost = DBChemfuelCost / 2;
@@ -441,7 +465,7 @@ namespace MLRP_ModSettings
             DefDatabase<TraitDef>.GetNamed("MLRP_AntiBronyTrait").degreeDatas[0].commonality = AntiBronyTrait;
 
             // UPDATE BUILDINGS
-
+			
             DefDatabase<ThingDef>.GetNamed("MLRP_DiscordLamp").costStuffCount = DiscordCost;
 
             var DiscordLampDef = DefDatabase<ThingDef>.GetNamed("MLRP_DiscordLamp");
@@ -461,6 +485,8 @@ namespace MLRP_ModSettings
             DefDatabase<ThingDef>.GetNamed("MLRP_Daybreaker").costStuffCount = SisterCost;
             DefDatabase<ThingDef>.GetNamed("MLRP_NightmareMoon").costStuffCount = SisterCost;
 
+            DefDatabase<ThingDef>.GetNamed("MLRP_MissPommel").costStuffCount = FabricExchangeCost;
+            DefDatabase<ThingDef>.GetNamed("MLRP_MarblePieStoneExchange").costStuffCount = StoneExchangeCost;
             DefDatabase<ThingDef>.GetNamed("MLRP_TreeHugger").costStuffCount = TreeHuggerCost;
 
             // UPDATE SUNNY STARSCOUT
@@ -905,6 +931,48 @@ namespace MLRP_ModSettings
                     if (recipe != null && recipe.ingredients != null && recipe.ingredients.Count > 0)
                     {
                         recipe.ingredients[0].SetBaseCount(DBChemfuelCost);
+                    }
+                }
+            }
+
+            // APPLY MEDPOD SETTINGS (IF ENABLED)
+
+            if (ModsConfig.IsActive("sumghai.medpod"))
+            {
+                var cutiePox = DefDatabase<HediffDef>.GetNamed("MLRP_CutiePox");
+
+                foreach (var def in DefDatabase<ThingDef>.AllDefsListForReading)
+                {
+                    if (def.comps == null) continue;
+
+                    foreach (var comp in def.comps)
+                    {
+                        if (comp.GetType().FullName !=
+                            "MedPod.CompProperties_TreatmentRestrictions")
+                            continue;
+
+                        var field = comp.GetType().GetField("neverTreatableHediffs");
+                        var list = (System.Collections.IList)field.GetValue(comp);
+
+                        if (list == null)
+                        {
+                            list = (System.Collections.IList)
+                                System.Activator.CreateInstance(field.FieldType);
+                            field.SetValue(comp, list);
+                        }
+
+                        object entry = field.FieldType.GetGenericArguments()[0]
+                            == typeof(string) ? (object)"MLRP_CutiePox" : cutiePox;
+
+                        if (settings.CureCutiePox)
+                        {
+                            while (list.Contains(entry))
+                                list.Remove(entry);
+                        }
+                        else if (!list.Contains(entry))
+                        {
+                            list.Add(entry);
+                        }
                     }
                 }
             }

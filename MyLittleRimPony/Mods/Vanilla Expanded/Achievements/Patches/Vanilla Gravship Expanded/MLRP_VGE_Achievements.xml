@@ -11,7 +11,7 @@
 					<defName>MLRP_VGE_Achievement_CompactPonyWorkbench</defName>
 					<label>Small But Mighty</label>
 					<description>Build a compact pony workbench</description>
-					<tab>MLRP_BuildingAchievementTab</tab>
+					<tab>MLRP_AchievementTab</tab>
 					
 					<tracker Class="AchievementsExpanded.BuildingTracker">
 						<def>MLRP_CompactPonyWorkbench</def>

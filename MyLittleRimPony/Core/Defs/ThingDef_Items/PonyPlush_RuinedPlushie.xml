@@ -1,9 +1,9 @@
 <Defs>
 
-	<ThingDef ParentName="ResourceBase">
+	<ThingDef>
 		<defName>PonyPlush_Ruined</defName>
 		<label>ruined pony plushie</label>
-		<thingClass>ThingWithComps</thingClass>
+		<thingClass>Thing</thingClass>
 		<description>This plushie has somehow been destroyed, and is truly a sad sight to behold.\n\nIt can be recycled at the plushie bench to recover some useful materials.</description>
 		<graphicData>
 			<texPath>Things/PonyPlush/Ruined</texPath>

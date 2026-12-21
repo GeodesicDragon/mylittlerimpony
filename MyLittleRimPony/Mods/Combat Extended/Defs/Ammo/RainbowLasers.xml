@@ -15,7 +15,7 @@
 
 	<ThingCategoryDef>
 		<defName>MLRP_Ammo</defName>
-		<label>My Little RimPony</label>
+		<label>Equestrian ammo</label>
 		<parent>Ammo</parent>
 		<iconPath>UI/Ammo_Equestria</iconPath>
 	</ThingCategoryDef>

@@ -47,6 +47,9 @@
 			<li>Pony_Plushies</li>
 		</thingCategories>
 		<costStuffCount>150</costStuffCount>
+		<costList>
+		  <Silver>10</Silver>
+		</costList>
 		<stuffCategories>
 			<li>Fabric</li>
 			<li>Leathery</li>

@@ -13,7 +13,7 @@
 				<defName>MLRP_Achievement_CadenceJavelins</defName>
 				<label>A Whole Lotta Love</label>
 				<description>Stockpile 1,000 rounds of wife thrower ammo</description>
-				<tab>MLRP_WeaponAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemTracker">
 					<def>Ammo_CadenceJavelins</def>
@@ -28,7 +28,7 @@
 				<defName>MLRP_Achievement_Ammo_TennisBalls</defName>
 				<label>Wimbledon This Ain't</label>
 				<description>Stockpile 1,000 rounds of tennis ball launcher ammo</description>
-				<tab>MLRP_WeaponAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemTracker">
 					<def>Ammo_TennisBalls</def>
@@ -43,7 +43,7 @@
 				<defName>MLRP_Achievement_RainbowLasers</defName>
 				<label>Hazardous Harmonious Materials</label>
 				<description>Stockpile 10,000 rounds of Rainbow Laser (AP) ammo</description>
-				<tab>MLRP_WeaponAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemTracker">
 					<def>Ammo_HarmonyLaser</def>
@@ -58,7 +58,7 @@
 				<defName>MLRP_Achievement_RainbowLasers_Sabot</defName>
 				<label>More Hazardous Harmonious Materials</label>
 				<description>Stockpile 10,000 rounds of Rainbow Laser (Sabot) ammo</description>
-				<tab>MLRP_WeaponAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemTracker">
 					<def>Ammo_HarmonyLaser_Sabot</def>
@@ -73,7 +73,7 @@
 				<defName>MLRP_Achievement_WoodenBullets</defName>
 				<label>Splinters, Splinters Everywhere</label>
 				<description>Stockpile 3,000 rounds of aggro turret ammo</description>
-				<tab>MLRP_WeaponAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemTracker">
 					<def>Ammo_WoodenBullets</def>

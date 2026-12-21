@@ -3,7 +3,7 @@
 <!--PATCH THE AMMO-->
 
 <Operation Class="PatchOperationReplace">
-	<xpath>/Defs/ThingDef[@Name="BaseProjectileHarmony"]/thingClass</xpath>
+	<xpath>/Defs/ThingDef[defName="Projectile_HarmonyRainbow"]/thingClass</xpath>
 	<value>
 		<thingClass>CombatExtended.BulletCE</thingClass>
 	</value>
@@ -13,6 +13,7 @@
 	<xpath>/Defs/ThingDef[defName="Projectile_HarmonyRainbow"]/projectile</xpath>
 	<value>
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
 			<damageAmountBase>20</damageAmountBase>
 			<armorPenetrationSharp>32</armorPenetrationSharp>
 			<armorPenetrationBlunt>58</armorPenetrationBlunt>
@@ -76,11 +77,11 @@
 		<soundCastTail>GunTail_Light</soundCastTail>
 		<muzzleFlashScale>0</muzzleFlashScale>
 	</Properties>
-	<AmmoUser>
-		<magazineSize>30</magazineSize>
-		<reloadTime>2.5</reloadTime>
-		<ammoSet>AmmoSet_HarmonyLasers</ammoSet>
-	</AmmoUser>
+    <AmmoUser>
+      <magazineSize>30</magazineSize>
+      <reloadTime>2.5</reloadTime>
+      <ammoSet>AmmoSet_HarmonyLasers</ammoSet>
+    </AmmoUser>
 	<FireModes>
 		<aiUseBurstMode>TRUE</aiUseBurstMode>
 		<aiAimMode>AimedShot</aiAimMode>

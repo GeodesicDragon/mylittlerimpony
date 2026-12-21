@@ -1,6 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+  <PawnKindDef>
+    <defName>MLRP_DiamondDogNewborn</defName>
+    <label>Diamond Dog</label>
+    <labelPlural>Diamond Dogs</labelPlural>
+    <race>Human</race>
+    <defaultFactionType>MLRP_DiamondDog_Faction</defaultFactionType>
+    <combatPower>0</combatPower>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>3~5</initialResistanceRange>
+  </PawnKindDef>
+
   <PawnKindDef Name="MLRP_DogKinds" Abstract="True">
     <race>Human</race>
     <defaultFactionType>MLRP_DiamondDog_Faction</defaultFactionType>

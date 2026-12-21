@@ -11,7 +11,7 @@
 				<defName>MLRP_Achievement_ArentBatsProtected</defName>
 				<label>Aren't Bats Protected?</label>
 				<description>Kill 100 Batponies</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				<tracker Class="AchievementsExpanded.KillTracker">
 					<raceDef>Human</raceDef>
 					<count>100</count>
@@ -26,7 +26,7 @@
 				<defName>MLRP_Achievement_UtterlyBatty</defName>
 				<label>Utterly Batty</label>
 				<description>Have three colonists of the batpony xenotype</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.XenotypeDefTracker">
 					<requireAll>true</requireAll>

@@ -13,7 +13,7 @@
 				<defName>MLRP_Achievement_ButtonMash</defName>
 				<label>I Still Don't Get It</label>
 				<description>Craft a Button Mash plushie</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.ItemCraftTracker">
 					<def>PonyPlush_ButtonMash</def>
@@ -30,7 +30,7 @@
 				<defName>MLRP_Achievement_ANewEquestria</defName>
 				<label>A New Equestria</label>
 				<description>Get a colonist from one of each of the pony xenotypes</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.XenotypeDefTracker">
 					<requireAll>true</requireAll>
@@ -66,7 +66,7 @@
 				<defName>MLRP_Achievement_SpayAndNeuter</defName>
 				<label>Spay And Neuter</label>
 				<description>Kill 100 Diamond Dogs</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				<tracker Class="AchievementsExpanded.KillTracker">
 					<raceDef>Human</raceDef>
 					<count>100</count>
@@ -81,7 +81,7 @@
 				<defName>MLRP_Achievement_GiftOfTheGab</defName>
 				<label>Gift Of The Gab</label>
 				<description>Use the Shrewd Negotiator ability 10 times</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.AbilityUseTracker">
 					
@@ -98,7 +98,7 @@
 				<defName>MLRP_Achievement_DogHouse</defName>
 				<label>Dog House</label>
 				<description>Have three colonists of the diamond dog xenotype</description>
-				<tab>MLRP_DLCAchievementTab</tab>
+				<tab>MLRP_AchievementTab</tab>
 				
 				<tracker Class="AchievementsExpanded.XenotypeDefTracker">
 					<requireAll>true</requireAll>

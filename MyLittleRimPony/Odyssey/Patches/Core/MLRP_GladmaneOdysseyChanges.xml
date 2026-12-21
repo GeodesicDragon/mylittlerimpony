@@ -1,0 +1,32 @@
+<Patch>
+
+	<Operation Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers/li[@Name="Gladmane_Gladius"]/stuff</xpath>
+				<value>
+					<stuff>Obsidian</stuff>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers/li[@Name="Gladmane_Gladius"]/silverCost</xpath>
+				<value>
+					<silverCost>590</silverCost>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers/li[@Name="Gladmane_Longsword"]/stuff</xpath>
+				<value>
+					<stuff>Obsidian</stuff>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers/li[@Name="Gladmane_Longsword"]/silverCost</xpath>
+				<value>
+					<silverCost>1120</silverCost>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+
+</Patch>

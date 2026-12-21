@@ -1,0 +1,11 @@
+<Defs>
+
+	<!--<ConceptDef>
+		<defName>MLRPConcept_EvilAlicorns</defName>
+		<label>MLRP: Daybreaker and Nightmare Moon</label>
+		<priority>95</priority>
+		<helpText>Nightmare Moon allows you to request many exotic items using silver, though it does work out to be more expensive than acquiring them normally.\n\nDaybreaker lets you convert materials, such as steel and uranium, into silver, which can then be turned into other materials. The majority of recipes she can perform require chemfuel as an ingredient.\n\nMany recipes at these buildings are locked behind research; you will receive a letter when new items become available, though you can disable this in the mod options.</helpText>
+		<helpTextController>Nightmare Moon allows you to request many exotic items using silver, though it does work out to be more expensive than acquiring them normally.\n\nDaybreaker lets you convert materials, such as steel and uranium, into silver, which can then be turned into other materials. The majority of recipes she can perform require chemfuel as an ingredient.\n\nMany recipes at these buildings are locked behind research; you will receive a letter when new items become available, though you can disable this in the mod options.</helpTextController>
+	</ConceptDef>-->
+  
+</Defs>

@@ -33,7 +33,6 @@ Nebula Veil artwork by Sweetpea-and-Friends: https://sweetpea-and-friends.carrd.
 
 * Source provided on Derpibooru was either missing or invalid.
 ** I had to make some minor edits to this image before I could use it, such as rotating or trimming.
-*** This image is used by an item or building which is only seen if a particular mod is enabled.
 
 |---CORE---|
 
@@ -93,6 +92,7 @@ Destroyed plushie: Me
 Heart's Desire: php11 (1467143)
 Tree Hugger: xboomdiersx (1506608) https://www.deviantart.com/xboomdiersx
 Limestone Pie: timelordomega (1362574)
+Gladmane: osipush (1267728)
 
 |---ROYALTY---|
 

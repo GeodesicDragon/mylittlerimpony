@@ -1,3 +1,44 @@
+Version 7.31.154 (December 21st 2026)
+
+* Core: Added Gladmane.
+	* Costs 300 steel, 100 plasteel, 100 jade, 12 components and 2 advanced components to build.
+	* Building him requires a pawn with a Construction skill of at least 15.
+	* Allows you to pay silver in exchange for high-quality weapons and armour.
+	* Items have a 90% chance of being Excellent, a 9% chance of being Masterwork and a 1% chance of being Legendary.
+	* Items cost 25% above the market value of Excellent quality, as specified by the RimWorld wiki.
+	* Items can be obtained for free and with no research requirements if devmode is enabled.
+	* Items available to purchase in Core: plasteel plate armour, plasteel gladius, plasteel longsword, shield belt, flak helmet, flak vest, flak jacket, flak pants, rainbow laser, recon helmet, recon armour, marine helmet, marine armour, charge rifle, charge lance, and minigun.
+	* Items available to purchase with the Royalty DLC: harp, harpsichord, piano, plasteel axe, monosword, zeushammer, plasmasword, prestige recon helmet, prestige recon armour, prestige marine helmet, prestige marine armour, cataphract helmet, prestige cataphract helmet, cataphract armour, prestige cataphract armour, locust armour, grenadier armour and phoenix armour.
+	* Items available to purchase with the Biotech DLC: airwire headset, array headset, mechcommander helmet, integrator headset, mechlord helmet and mechlord suit.
+	* Items available to purchase with the Odyssey DLC: vacsuit helmet, vacsuit, kid vacsuit (requires Biotech), and beam repeater.
+	* Unlike other buildings, this one doesn't use bills; simply click on it and use the 'Buy Equipment' gizmo to make your purchases. Coloured squares indicate spots where items can appear; cyan is where the next item will appear, green is where other items can spawn.
+	* Items can only be acquired once you have completed the relevant research; advanced fabrication unlocks the Royalty weapons.
+* Core: Added a new mod setting which lets you configure how much stuff is needed to build the Fabric Exchange (between 100 and 500).
+* Core: Added a new mod setting which lets you configure how much stuff is needed to build the Stone Exchange (between 100 and 500).
+* MedPod: Re-added the option to set whether or not MedPods can cure the Cutie Pox. Disabled by default.
+* Vanilla Achievements Expanded: Added an achievement to build Gladmane.
+* Core: Removed support for version 1.5 of RimWorld.
+* Core: Fixed background of the smaller Sunny Starscout image at storyteller selection.
+* Core: Making Starlight Glimmer plushies now requires 250 silver on top of the regular textile cost. (1)
+* Core: Fixed the letter sent after researching medicine production saying that the bulk recipe was available at the Stone Exchange.
+* Core: Reduced the amount of work required to build Tree Hugger to 720 (was 7200).
+* Core: Reduced the amount of work required to build the Fabric Exchange to 720 (was 7200).
+* Core: Making herbal cure kits no longer has any skill requirements.
+* Core: Kibble acquired from the Nightmare Moon statue no longer lists silver as an ingredient.
+* Core: Fixed NPC faction exotic goods traders stocking large numbers of Heart's Desire flowers.
+* Biotech: Fixed an error that caused Diamond Dog births to fail repeatedly when newborns inherited skill requirements they couldn't meet.
+* Biotech: Making child-equippable Starlight Glimmer plushies now requires 100 silver on top of the regular textile cost. (1)
+* Odyssey: Corrected a typo in the description of the 'purchase vacskin gland' recipe at Nebula Veil.
+* Combat Extended: Researching advanced magical ammunition no longer requires you to complete rainbow laser research first.
+* Combat Extended: Reduced bulk capacity added by the Big Macintosh plushie to 15 (was 25).
+* Combat Extended: Fixed being unable to load the rainbow laser with Sabot rounds.
+* Combat Extended: Fixed an issue where fired rainbow lasers would remain visible.
+* MedPod: Fixed a patch error that would cause the game to show a black screen when started.
+* MedPod: Fixed not being able to request isolinear processors from Nightmare Moon.
+* Vanilla Achievements Expanded: Moved all achievements back into one tab.
+
+1. This change has been made in an attempt to balance out the changes I made to her in Version 7.26.125 of the mod.
+
 Version 7.26.135 (November 11th 2026)
 
 * Core: Added missing recipe to the letter you receive after researching medicine production.

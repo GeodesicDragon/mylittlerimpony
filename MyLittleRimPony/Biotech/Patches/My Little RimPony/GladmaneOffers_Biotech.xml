@@ -1,0 +1,51 @@
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers</xpath>
+		<value>
+			<li>
+				<item>Apparel_AirwireHeadset</item>
+				<silverCost>435</silverCost>
+				<researchPrerequisites>
+					<li>BasicMechtech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_ArrayHeadset</item>
+				<silverCost>675</silverCost>
+				<researchPrerequisites>
+					<li>StandardMechtech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_ArmorHelmetMechCommander</item>
+				<silverCost>2420</silverCost>
+				<researchPrerequisites>
+					<li>StandardMechtech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_IntegratorHeadset</item>
+				<silverCost>4295</silverCost>
+				<researchPrerequisites>
+					<li>HighMechtech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_ArmorHelmetMechlordHelmet</item>
+				<silverCost>7920</silverCost>
+				<researchPrerequisites>
+					<li>UltraMechtech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_MechlordSuit</item>
+				<silverCost>9870</silverCost>
+				<researchPrerequisites>
+					<li>UltraMechtech</li>
+				</researchPrerequisites>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>

@@ -1,0 +1,48 @@
+<Patch>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers</xpath>
+		<value>
+			<li>
+				<item>Gun_BeamRepeater</item>
+				<silverCost>2315</silverCost>
+				<researchPrerequisites>
+					<li>BeamWeapons</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_VacsuitHelmet</item>
+				<silverCost>365</silverCost>
+				<researchPrerequisites>
+					<li>OrbitalTech</li>
+				</researchPrerequisites>
+			</li>
+			<li>
+				<item>Apparel_Vacsuit</item>
+				<silverCost>1165</silverCost>
+				<researchPrerequisites>
+					<li>OrbitalTech</li>
+				</researchPrerequisites>
+			</li>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Biotech</li>
+		</mods>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="MLRP_Gladmane"]/comps/li/offers</xpath>
+			<value>
+				<li>
+					<item>Apparel_VacsuitChildren</item>
+					<silverCost>1165</silverCost>
+					<researchPrerequisites>
+						<li>OrbitalTech</li>
+					</researchPrerequisites>
+				</li>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>

@@ -27,19 +27,28 @@
 		<destroyOnDrop>False</destroyOnDrop>
 	</ThingDef>
 
-	<ThingDef ParentName="BaseProjectileHarmony">
+	<ThingDef>
 		<defName>Projectile_HarmonyRainbow_Sabot</defName>
 		<label>Harmony laser (Sabot)</label>
+		<graphicData>
+			<texPath>Things/Projectiles/RainbowLaser</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1</drawSize>
+			<shaderType>Transparent</shaderType>
+		</graphicData>
+		<category>Projectile</category>
+		<tickerType>Normal</tickerType>
+		<altitudeLayer>Projectile</altitudeLayer>
+		<thingClass>CombatExtended.BulletCE</thingClass>
+		<useHitPoints>False</useHitPoints>
+		<neverMultiSelect>True</neverMultiSelect>
 		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
 			<damageAmountBase>15</damageAmountBase>
 			<armorPenetrationSharp>64</armorPenetrationSharp>
 			<armorPenetrationBlunt>116</armorPenetrationBlunt>
 			<speed>180</speed>
 		</projectile>
-		<graphicData>
-			<texPath>Things/Projectiles/RainbowLaser</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-		</graphicData>
 	</ThingDef>
 
 	<!-- Recipes -->
